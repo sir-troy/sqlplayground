@@ -847,7 +847,7 @@ function renderSchema(){
   if (!items.length) { list.innerHTML = `<div class="empty">${schema.length ? 'No match' : 'No tables yet.<br>Create one, import a file, or load sample data from the ⋯ menu.'}</div>`; return; }
   list.innerHTML = items.map(t => `<div class="tbl ${openTables.has(t.name) || (f && t.cols.some(c => c.name.toLowerCase().includes(f))) ? 'open' : ''}" data-t="${esc(t.name)}">
     <div class="tbl-h"><span class="car">▶</span><span class="ico ${t.type==='view'?'v':''}">${t.type==='view'?'V':'T'}</span><span class="nm">${esc(t.name)}</span><button class="q" title="Query this table">Query</button><span class="cnt">${t.count == null ? '' : t.count.toLocaleString()}</span></div>
-    <div class="cols">${t.cols.map(c => `<div class="col" data-c="${esc(c.name)}" title="Insert column name">${c.pk ? '<span class="pk">🔑</span>' : ''}<span>${esc(c.name)}</span><span class="t">${esc(c.type)}</span></div>`).join('')}</div></div>`).join('');
+    <div class="cols">${t.cols.map(c => `<div class="col" data-c="${esc(c.name)}" title="Insert column name">${c.pk ? '<span class="pk" style="font:700 9px/1 system-ui;letter-spacing:.04em;padding:1px 3px;border:1px solid currentColor;border-radius:3px">PK</span>' : ''}<span>${esc(c.name)}</span><span class="t">${esc(c.type)}</span></div>`).join('')}</div></div>`).join('');
   $$('.tbl', list).forEach(el => {
     const name = el.dataset.t;
     $('.tbl-h', el).onclick = (e) => { if (e.target.classList.contains('q')) return; el.classList.toggle('open'); el.classList.contains('open') ? openTables.add(name) : openTables.delete(name); };
