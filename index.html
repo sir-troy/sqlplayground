@@ -17,6 +17,7 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9QZY61DZ0G"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9QZY61DZ0G');</script>
 <link rel="canonical" href="https://sqlplayground.useful-indeed.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=IBM+Plex+Mono:wght@400;500&display=block">
 <link rel="stylesheet" href="useful-indeed/footer.css">
 <script src="version-log.js"></script>
 <link rel="icon" type="image/svg+xml" href="logo.svg">
@@ -24,7 +25,7 @@
 <style id="useful-indeed-site">.brand img.logo{background:none;border-radius:7px;display:block;width:28px;height:28px}@media (max-width:820px){#bodyGrid.body{grid-template-columns:1fr}#bodyGrid.body.showside{grid-template-columns:min(260px,72vw) 1fr}}@media (max-width:560px){.app header{gap:6px;padding:0 8px}.app header .brand{font-size:0;gap:0}.app #dialectBadge{display:none}.app #dialect{max-width:140px}.app header .btn .kbd{display:none}}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=block" rel="stylesheet">
 <style>
 :root{
   --font: 'Inter', system-ui, -apple-system, Segoe UI, sans-serif;
@@ -1059,11 +1060,15 @@ ORDER BY amount DESC;
 SELECT * FROM orders
 ORDER BY amount DESC
 FETCH FIRST 5 ROWS ONLY;</pre></div></div><p>Most SQL is shared between databases, but small details differ: how to limit rows, how to join text, date functions and auto-increment columns. Switching the dialect in the playground lets you practise the version your job or exam uses.</p><h2>A practice plan</h2><style>@keyframes vzGlow{0%,100%{background:transparent}10%,22%{background:rgba(255,196,0,.28)}}</style><div class="vz vz-flow"><span class="vz-chip" style="animation:vzGlow 7.2s infinite;animation-delay:0.0s">SELECT & WHERE</span><span class="vz-arrow">→</span><span class="vz-chip" style="animation:vzGlow 7.2s infinite;animation-delay:1.2s">ORDER BY & LIMIT</span><span class="vz-arrow">→</span><span class="vz-chip" style="animation:vzGlow 7.2s infinite;animation-delay:2.4s">JOIN</span><span class="vz-arrow">→</span><span class="vz-chip" style="animation:vzGlow 7.2s infinite;animation-delay:3.6s">GROUP BY & HAVING</span><span class="vz-arrow">→</span><span class="vz-chip" style="animation:vzGlow 7.2s infinite;animation-delay:4.8s">Subqueries</span><span class="vz-arrow">→</span><span class="vz-chip" style="animation:vzGlow 7.2s infinite;animation-delay:6.0s">Window functions</span></div><p class="vz-cap">Work through one step per session with the sample databases.</p><h2>More questions</h2><details><summary>Can I break anything?</summary><p>No. The database lives in your browser. Reset it any time to start fresh.</p></details><details><summary>Can I save my queries?</summary><p>Copy them out or export your results; nothing is stored on a server.</p></details><details><summary>What should I learn after joins?</summary><p>GROUP BY with aggregates, then subqueries, then window functions such as ROW_NUMBER and running totals.</p></details></section><!--/deep-->
-<footer class="ui-foot ui-foot--float">
+<footer class="ui-foot ui-foot--jump">
   <div class="ui-foot-in">
-    <a class="ui-foot-brand" href="https://useful-indeed.com" title="More small, free tools on useful-indeed"><img src="useful-indeed/logo.svg" alt="useful-indeed logo" width="22" height="22"><span>© <span data-ui-year>2026</span> <b>useful-indeed</b></span></a>
-    <nav class="ui-foot-nav" aria-label="Site"><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a></nav>
-    <button type="button" class="ui-foot-ver" data-ui-ver>v1.0 · Version log</button>
+    <span class="ui-foot-kick">More small, free tools</span>
+    <a class="ui-foot-brand" href="https://useful-indeed.com" title="More small, free tools on useful-indeed"><svg viewBox="22 10 90 100" aria-hidden="true"><path class="ui-foot-u" d="M36 46v28a28 28 0 0 0 56 0V46" fill="none" stroke-width="14" stroke-linecap="round"/><g><circle class="ui-foot-d" cx="56" cy="86" r="6" fill="#8b5cf6"/><circle class="ui-foot-d" cx="72" cy="86" r="6" fill="#e9a512"/><circle class="ui-foot-d" cx="50" cy="72" r="6" fill="#ffd23f"/><circle class="ui-foot-d" cx="64" cy="72" r="6" fill="#ce1126"/><circle class="ui-foot-d" cx="78" cy="72" r="6" fill="#ff5e7e"/><circle class="ui-foot-d" cx="57" cy="58" r="6" fill="#16a34a"/><circle class="ui-foot-d" cx="71" cy="58" r="6" fill="#3ec7c0"/><circle class="ui-foot-d" cx="64" cy="42" r="6" fill="#5b8cff"/><circle class="ui-foot-d" cx="50" cy="28" r="6" fill="#2F5D8A"/><circle class="ui-foot-d" cx="80" cy="22" r="6" fill="#a594ff"/></g><circle class="ui-foot-k" cx="104" cy="104" r="6"/></svg><span class="ui-foot-w">useful, indeed.</span><span class="ui-foot-arr" aria-hidden="true">&#8599;</span></a>
+    <div class="ui-foot-side">
+      <nav class="ui-foot-nav" aria-label="Site"><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a></nav>
+      <div class="ui-foot-act"><button type="button" class="ui-foot-ver" data-ui-ver>v1.0 · Version log</button></div>
+      <div class="ui-foot-copy">&copy; <span data-ui-year>2026</span> useful-indeed &middot; runs in your browser</div>
+    </div>
   </div>
 </footer>
 <script src="useful-indeed/badge.js" defer></script>
